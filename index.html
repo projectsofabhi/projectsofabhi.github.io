@@ -2,8 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <!-- Fixed width: phones show the desktop layout, zoomed out. For the mobile layout use width=device-width, initial-scale=1 -->
-  <meta name="viewport" content="width=1280">
+  <!-- Phones get a fixed 840px layout (two project columns), tablets 1280px, always opened
+       zoomed to fit the screen exactly. Laptops and desktops ignore the viewport tag. -->
+  <meta name="viewport" content="width=840" id="viewport">
+  <script>
+    (function () {
+      var meta = document.getElementById('viewport');
+      var small = Math.min(screen.width, screen.height);
+      var phone = small < 600, width = phone ? 840 : 1280;
+      if (phone) document.documentElement.classList.add('is-phone');
+      function fit() {
+        // In landscape the notch takes an unknown share of the width, so let the browser fit it.
+        var scale = Math.floor(small / width * 10000) / 10000;
+        meta.setAttribute('content', 'width=' + width + (window.matchMedia('(orientation: landscape)').matches ? '' :
+          ', initial-scale=' + scale + ', minimum-scale=' + scale));
+      }
+      fit();
+      window.addEventListener('orientationchange', function () { setTimeout(fit, 100); });
+    })();
+  </script>
   <title>Abhijith Pradeepkumar — Robotics Engineer &amp; Coder</title>
   <meta name="description" content="Abhijith Pradeepkumar is a robotics engineer and coder (MSc Robotics, University of Birmingham) working on ROS 2, SLAM, autonomous navigation, embedded systems and computer vision.">
   <meta name="author" content="Abhijith Pradeepkumar">
@@ -32,7 +49,7 @@
 
   <link rel="preload" as="image" href="assets/img/face-illustrated.webp">
   <link rel="preload" as="image" href="assets/img/face-photo.webp">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
   <script>document.documentElement.classList.add('js');</script>
 
   <script type="application/ld+json">

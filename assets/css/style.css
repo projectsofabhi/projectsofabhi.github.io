@@ -21,7 +21,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 10px); -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 10px); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   margin: 0;
   font-family: var(--font);
@@ -306,6 +306,18 @@ button { font: inherit; background: none; border: 0; color: inherit; cursor: poi
   .facts div { grid-template-columns: 1fr; gap: .2rem; }
   .footer__inner { flex-direction: column; align-items: center; }
 }
+
+/* Phones: 840px layout zoomed to fit (see the script in index.html), so text is set larger */
+.is-phone { font-size: 125%; --pad: 28px; --header-h: 80px; }
+.is-phone .cards, .is-phone .skills { gap: 1.1rem; }
+.is-phone .card__body { padding: 1.1rem 1.1rem 1.2rem; }
+.is-phone .stats li { padding: .45rem .4rem; }
+.is-phone .hero { --face-w: 56vw; min-height: 0; height: 500px; }
+.is-phone .hero__side { top: 12%; width: 27vw; }
+.is-phone .hero__word { font-size: 3rem; }
+.is-phone .hero__code { display: none; }
+.is-phone .about { grid-template-columns: 1fr; }
+.is-phone .facts { margin-top: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
