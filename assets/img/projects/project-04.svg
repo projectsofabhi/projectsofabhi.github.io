@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Vision-based harvesting robot schematic">
+<defs>
+  <radialGradient id="g04bg" cx="62%" cy="45%" r="75%">
+    <stop offset="0" stop-color="#121A26"/><stop offset=".6" stop-color="#0B1017"/><stop offset="1" stop-color="#080B10"/>
+  </radialGradient>
+  <pattern id="g04grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="g04glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#A6E36B" stop-opacity=".16"/><stop offset="1" stop-color="#A6E36B" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="1600" height="1000" fill="url(#g04bg)"/>
+<rect width="1600" height="1000" fill="url(#g04grid)"/>
+<circle cx="1050" cy="330" r="420" fill="url(#g04glow)"/>
+<path d="M1600 170 C1400 200 1250 260 1080 320 S820 380 720 360" fill="none" stroke="#3A4A3A" stroke-width="14" stroke-linecap="round"/>
+<path d="M1250 255 C1200 330 1180 380 1150 440M980 340 C960 410 930 450 900 500" fill="none" stroke="#3A4A3A" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="1130" cy="284" rx="46" ry="16" transform="rotate(-43 1130 284)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1453" cy="139" rx="46" ry="16" transform="rotate(0 1453 139)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1479" cy="148" rx="46" ry="16" transform="rotate(7 1479 148)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1253" cy="190" rx="46" ry="16" transform="rotate(-15 1253 190)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1323" cy="257" rx="46" ry="16" transform="rotate(27 1323 257)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="886" cy="310" rx="46" ry="16" transform="rotate(-47 886 310)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1165" cy="386" rx="46" ry="16" transform="rotate(11 1165 386)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1379" cy="231" rx="46" ry="16" transform="rotate(30 1379 231)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="841" cy="331" rx="46" ry="16" transform="rotate(21 841 331)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1341" cy="247" rx="46" ry="16" transform="rotate(-49 1341 247)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="973" cy="285" rx="46" ry="16" transform="rotate(-26 973 285)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1408" cy="188" rx="46" ry="16" transform="rotate(46 1408 188)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1463" cy="147" rx="46" ry="16" transform="rotate(-15 1463 147)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1153" cy="209" rx="46" ry="16" transform="rotate(-9 1153 209)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1485" cy="153" rx="46" ry="16" transform="rotate(12 1485 153)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="857" cy="385" rx="46" ry="16" transform="rotate(47 857 385)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="922" cy="256" rx="46" ry="16" transform="rotate(-50 922 256)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1192" cy="199" rx="46" ry="16" transform="rotate(-50 1192 199)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1157" cy="387" rx="46" ry="16" transform="rotate(-10 1157 387)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1079" cy="348" rx="46" ry="16" transform="rotate(-49 1079 348)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1224" cy="223" rx="46" ry="16" transform="rotate(13 1224 223)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1527" cy="133" rx="46" ry="16" transform="rotate(7 1527 133)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1245" cy="214" rx="46" ry="16" transform="rotate(-28 1245 214)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1556" cy="315" rx="46" ry="16" transform="rotate(-45 1556 315)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1324" cy="356" rx="46" ry="16" transform="rotate(-32 1324 356)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<ellipse cx="1249" cy="191" rx="46" ry="16" transform="rotate(-16 1249 191)" fill="#18261C" stroke="#2F4A33" stroke-width="1.5"/>
+<circle cx="1150" cy="462" r="22" fill="#C79A5A" fill-opacity=".85" stroke="#000" stroke-opacity=".3"/>
+<g fill="none" stroke="#A6E36B" stroke-width="2.5"><path d="M1112 436v-12h12M1176 424h12v12M1188 488v12h-12M1124 500h-12v-12"/></g>
+<text x="1112" y="414" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#A6E36B">RIPE</text>
+<circle cx="900" cy="520" r="22" fill="#C79A5A" fill-opacity=".85" stroke="#000" stroke-opacity=".3"/>
+<g fill="none" stroke="#A6E36B" stroke-width="2.5"><path d="M862 494v-12h12M926 482h12v12M938 546v12h-12M874 558h-12v-12"/></g>
+<text x="862" y="472" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#A6E36B">RIPE</text>
+<circle cx="1330" cy="360" r="22" fill="#7E9E58" fill-opacity=".85" stroke="#000" stroke-opacity=".3"/>
+<g fill="none" stroke="#6F7B8B" stroke-width="2.5"><path d="M1292 334v-12h12M1356 322h12v12M1368 386v12h-12M1304 398h-12v-12"/></g>
+<text x="1292" y="312" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#6F7B8B">UNRIPE</text>
+<circle cx="1030" cy="410" r="22" fill="#7E9E58" fill-opacity=".85" stroke="#000" stroke-opacity=".3"/>
+<g fill="none" stroke="#6F7B8B" stroke-width="2.5"><path d="M992 384v-12h12M1056 372h12v12M1068 436v12h-12M1004 448h-12v-12"/></g>
+<text x="992" y="362" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#6F7B8B">UNRIPE</text>
+<circle cx="1460" cy="300" r="22" fill="#C79A5A" fill-opacity=".85" stroke="#000" stroke-opacity=".3"/>
+<g fill="none" stroke="#A6E36B" stroke-width="2.5"><path d="M1422 274v-12h12M1486 262h12v12M1498 326v12h-12M1434 338h-12v-12"/></g>
+<text x="1422" y="252" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5" fill="#A6E36B">RIPE</text>
+<rect x="230" y="790" width="300" height="34" rx="6" fill="#121A24" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<circle cx="280" cy="838" r="20" fill="#0B1017" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle cx="480" cy="838" r="20" fill="#0B1017" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+<path d="M260 540.0L500 623.3333333333334M500 540.0L260 623.3333333333334" stroke="#94A0AF" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+<circle cx="380" cy="581.6666666666667" r="5" fill="#94A0AF"/>
+<path d="M260 623.3333333333334L500 706.6666666666667M500 623.3333333333334L260 706.6666666666667" stroke="#94A0AF" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+<circle cx="380" cy="665.0" r="5" fill="#94A0AF"/>
+<path d="M260 706.6666666666666L500 790.0M500 706.6666666666666L260 790.0" stroke="#94A0AF" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+<circle cx="380" cy="748.3333333333333" r="5" fill="#94A0AF"/>
+<rect x="240" y="514" width="280" height="26" rx="5" fill="#121A24" stroke="#A6E36B" stroke-opacity=".6" stroke-width="2"/>
+<line x1="380" y1="514" x2="410" y2="350" stroke="#1A2431" stroke-width="22" stroke-linecap="round"/><line x1="380" y1="514" x2="410" y2="350" stroke="#F2F5F8" stroke-opacity=".55" stroke-width="2"/>
+<line x1="410" y1="350" x2="640" y2="260" stroke="#1A2431" stroke-width="22" stroke-linecap="round"/><line x1="410" y1="350" x2="640" y2="260" stroke="#F2F5F8" stroke-opacity=".55" stroke-width="2"/>
+<line x1="640" y1="260" x2="810" y2="290" stroke="#1A2431" stroke-width="22" stroke-linecap="round"/><line x1="640" y1="260" x2="810" y2="290" stroke="#F2F5F8" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="380" cy="514" r="14" fill="#0B1017" stroke="#A6E36B" stroke-width="3"/>
+<circle cx="410" cy="350" r="14" fill="#0B1017" stroke="#A6E36B" stroke-width="3"/>
+<circle cx="640" cy="260" r="14" fill="#0B1017" stroke="#A6E36B" stroke-width="3"/>
+<circle cx="810" cy="290" r="14" fill="#0B1017" stroke="#A6E36B" stroke-width="3"/>
+<path d="M820 276l40 -6M820 304l40 6" stroke="#F2F5F8" stroke-width="4" stroke-linecap="round"/>
+<rect x="608" y="224" width="44" height="32" rx="5" fill="#0B1017" stroke="#A6E36B" stroke-width="2.5"/><circle cx="640" cy="240" r="7" fill="none" stroke="#A6E36B" stroke-width="2"/>
+<path d="M652 240L1180 160M652 240L1180 640" stroke="#A6E36B" stroke-opacity=".35" stroke-dasharray="6 8"/>
+<text x="600" y="206" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#A6E36B">RGB CAMERA</text>
+<text x="550" y="820" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#94A0AF">4-DOF ARM · SCISSOR LIFT</text>
+<g font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="15" letter-spacing="2.5" fill="#94A0AF">
+  <text x="1504" y="112" text-anchor="end" fill="#A6E36B">IMAGE SLOT 04 · 1600 × 1000 PX · 16:10</text>
+  <text x="96" y="910" fill="#6F7B8B">SCHEMATIC ILLUSTRATION — REPLACE WITH YOUR OWN PHOTO / SCREENSHOT</text>
+</g>
+<g fill="none" stroke="#A6E36B" stroke-opacity=".55" stroke-width="1.5">
+  <path d="M60 90V60H90M1510 60H1540V90M1540 910V940H1510M90 940H60V910"/>
+</g>
+</svg>
