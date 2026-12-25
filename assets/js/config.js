@@ -12,6 +12,7 @@ window.SITE_CONFIG = {
   // image: your own photo/screenshot (1600 × 1000 px, 16:10, WebP/JPG). "" keeps the placeholder.
   // link: "View project" target. repo / video: optional extra links (only shown if filled).
   projects: {
+    "07": { image: "", link: "https://github.com/abhijithpradeepkumar/Autonomous-Mobile-Robot-AMR-", repo: "", video: "" }, // Autonomous Mobile Robot (AMR)
     "01": { image: "", link: "", repo: "", video: "" }, // Multi-Agent Warehouse Navigation
     "02": { image: "", link: "", repo: "", video: "" }, // Autonomous Hotel Delivery Robot
     "03": { image: "", link: "https://github.com/abhijithpradeepkumar/Animatronic-Robot-Head", repo: "", video: "" }, // Animatronic Robot Head

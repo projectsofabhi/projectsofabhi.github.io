@@ -49,7 +49,7 @@
 
   <link rel="preload" as="image" href="assets/img/face-illustrated.webp">
   <link rel="preload" as="image" href="assets/img/face-photo.webp">
-  <link rel="stylesheet" href="assets/css/style.css?v=2">
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
   <script>document.documentElement.classList.add('js');</script>
 
   <script type="application/ld+json">
@@ -135,6 +135,17 @@
 
         <ul class="cards">
           <!-- Each image slot: 1600 × 1000 px (16:10). Set your own in assets/js/config.js -->
+          <li class="card card--wide reveal" data-project="07">
+            <div class="card__img"><img src="assets/img/projects/autonomous-mobile-robot.jpg" alt="Four-wheeled mobile robot with a LiDAR on top, next to a laptop controlling it" width="1491" height="932" loading="lazy"></div>
+            <div class="card__body">
+              <p class="card__kicker">ROS 2 navigation platform <em>in progress</em></p>
+              <h3>Autonomous Mobile Robot (AMR)</h3>
+              <p>A four-wheel robot built on ROS 2 that drives itself and avoids obstacles using a 360° LiDAR. An ESP32 controls the motors, and a wireless browser dashboard offers manual driving and a live LiDAR view. Tested on a real floor with real obstacles.</p>
+              <ul class="tags"><li>ROS 2 Jazzy</li><li>Python</li><li>Arduino Ventuno Q</li><li>ESP32</li><li>RPLIDAR A1</li></ul>
+              <div class="card__links" data-links="07"></div>
+            </div>
+          </li>
+
           <li class="card reveal" data-project="01">
             <div class="card__img"><img src="assets/img/projects/project-01.svg" alt="Multi-agent warehouse path planning" width="1600" height="1000" loading="lazy"></div>
             <div class="card__body">
@@ -267,7 +278,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/config.js"></script>
+  <script src="assets/js/config.js?v=3"></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>

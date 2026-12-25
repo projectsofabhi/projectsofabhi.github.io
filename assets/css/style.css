@@ -199,6 +199,12 @@ button { font: inherit; background: none; border: 0; color: inherit; cursor: poi
 .card h3 { font-size: 1.3rem; font-weight: 600; line-height: 1.2; letter-spacing: -.01em; color: #222; }
 .card p { font-size: .96rem; color: var(--ink-2); }
 
+/* Full-width card: image beside the text */
+.card--wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+.card--wide .card__img { aspect-ratio: auto; min-height: 100%; position: relative; }
+.card--wide .card__img img { position: absolute; inset: 0; }
+.card--wide .card__body { padding: 2rem; min-height: 340px; }
+
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); margin-top: .2rem; }
 .stats li { padding: .5rem .6rem; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: .72rem; color: var(--muted); line-height: 1.3; }
 .stats b { display: block; font-size: 1.02rem; font-weight: 600; color: #222; font-variant-numeric: tabular-nums; }
@@ -274,6 +280,9 @@ button { font: inherit; background: none; border: 0; color: inherit; cursor: poi
   .brand__name { display: none; }
   .nav ul { gap: 1.5rem; }
   .cards { grid-template-columns: repeat(2, 1fr); }
+  .card--wide { grid-template-columns: 1fr; }
+  .card--wide .card__img { aspect-ratio: 16 / 9; min-height: 0; }
+  .card--wide .card__body { min-height: 0; }
   .skills { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -311,6 +320,7 @@ button { font: inherit; background: none; border: 0; color: inherit; cursor: poi
 .is-phone { font-size: 125%; --pad: 28px; --header-h: 80px; }
 .is-phone .cards, .is-phone .skills { gap: 1.1rem; }
 .is-phone .card__body { padding: 1.1rem 1.1rem 1.2rem; }
+.is-phone .card--wide .card__body { padding: 1.1rem 1.1rem 1.2rem; }
 .is-phone .stats li { padding: .45rem .4rem; }
 .is-phone .hero { --face-w: 56vw; min-height: 0; height: 500px; }
 .is-phone .hero__side { top: 12%; width: 27vw; }
