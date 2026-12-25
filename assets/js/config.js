@@ -17,7 +17,6 @@ window.SITE_CONFIG = {
     "02": { image: "", link: "", repo: "", video: "" }, // Autonomous Hotel Delivery Robot
     "03": { image: "", link: "https://github.com/abhijithpradeepkumar/Animatronic-Robot-Head", repo: "", video: "" }, // Animatronic Robot Head
     "04": { image: "", link: "", repo: "", video: "" }, // Vision-Based Nutmeg Harvesting Robot
-    "05": { image: "", link: "", repo: "", video: "" }, // 2D LiDAR-Based Robot Perception
-    "06": { image: "", link: "", repo: "", video: "" }  // Wireless Micro Quadcopter
+    "05": { image: "", link: "", repo: "", video: "" }  // 2D LiDAR-Based Robot Perception
   }
 };
